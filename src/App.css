@@ -1,11 +1,15 @@
 .nav{
   background-color: whitesmoke;
+  display: flex;
+  justify-content: space-evenly;
   p{
-    display: inline-block;
-    margin-left:50px;
+    /* display: inline-block;
+    margin-left:50px; */
+    /* display: flex;
+    justify-content: space-around; */
   }
   h1{
-    display: inline-block;
+    display: flex;
     padding-right: 60%;
   }
 }
